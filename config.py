@@ -1,2 +1,3 @@
-TOKEN = "MTUxMzc1NDMyNjY0Mjk4Mjk3Nw.G0gxaR.BxKwNRwE3Gv_STcRFOjB9ac2jAxypnahxcBvyQ"
+import os
+TOKEN = os.getenv("TOKEN", "PON_TU_TOKEN_AQUI")
 PREFIX = "!"
